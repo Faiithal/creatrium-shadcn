@@ -1,8 +1,3 @@
-# React + Vite
+# Creatrium: Project Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This a final project for my project proposal in senior high school where it utilizes ReactJS to grab project data and media from the Backend made in Laravel. This aims to centralize projects made by different students in one system and showcases it to others.
